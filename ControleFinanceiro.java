@@ -44,7 +44,7 @@ public class ControleFinanceiro {
 
                     if (valorReceita <= 0) {
                     
-                        System.out.println("Erro, não há valor algum.");
+                        System.out.println("Erro, não há valor algum para adicionar.");
                     
                     } else {
                         valorReceita = saldo + totalReceitas;
@@ -69,6 +69,21 @@ public class ControleFinanceiro {
                         // - Subtraia 'valorDespesa' do 'saldo'
                         // - Some 'valorDespesa' em 'totalDespesas'
                         // - Adicione na lista: historicoDespesas = historicoDespesas + " - " + nomeDespesa + ": R$ " + valorDespesa + "\n";
+
+                    if (valorDespesa <= 0) {
+                    
+                        System.out.print("Este valor é inválido");    
+    
+                    }
+                    
+                    if (valorDespesa > saldo) {
+                    
+                        System.out.print("saldo insuficiente");    
+    
+                    } else {
+
+
+                    }
 
                     break;
 
