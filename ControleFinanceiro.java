@@ -47,7 +47,8 @@ public class ControleFinanceiro {
                         System.out.println("Erro, não há valor algum para adicionar.");
                     
                     } else {
-                        valorReceita = saldo + totalReceitas;
+                        saldo = saldo + valorReceita;
+                        totalReceitas = totalReceitas + valorReceita;
                         System.out.println("Valor adicionado com sucesso!");
                     }
 
@@ -70,20 +71,20 @@ public class ControleFinanceiro {
                         // - Some 'valorDespesa' em 'totalDespesas'
                         // - Adicione na lista: historicoDespesas = historicoDespesas + " - " + nomeDespesa + ": R$ " + valorDespesa + "\n";
 
-                    if (valorDespesa <= 0) {
+                    if (valorDespesa <= 0) { 
+                        System.out.print("Este valor é inválido");
+                        
+                        if (valorDespesa > saldo) {
+                                                
+                                    
+                        } else {
+                            saldo = saldo - valorDespesa;
+                        }
                     
-                        System.out.print("Este valor é inválido");    
-    
-                    }
-                    
-                    if (valorDespesa > saldo) {
-                    
-                        System.out.print("saldo insuficiente");    
-    
                     } else {
-
-
+                        totalDespesas = totalDespesas + valorDespesa;
                     }
+                    
 
                     break;
 
