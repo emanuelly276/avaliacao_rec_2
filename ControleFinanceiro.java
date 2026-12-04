@@ -75,7 +75,7 @@ public class ControleFinanceiro {
                         System.out.print("Este valor é inválido");
                         
                         if (valorDespesa > saldo) {
-                                                
+                            System.out.print("Saldo insuficiente");
                                     
                         } else {
                             saldo = saldo - valorDespesa;
@@ -98,6 +98,16 @@ public class ControleFinanceiro {
 
                     // Arrume 3: Se 'valorMeta' <= 0, mostre erro.
                         // Senão, guarde 'valorMeta' na variável 'objetivoMeta' e mostre mensagem de sucesso.
+
+                    if (valorMeta <= 0) {
+                    
+                        System.out.println("Erro");
+                    
+                    } else {
+                        valorMeta = objetivoMeta;
+                        System.out.println("Valor adicionado com sucesso!");
+                    }
+
 
                     break;
 
